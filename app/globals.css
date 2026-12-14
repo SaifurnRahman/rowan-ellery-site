@@ -96,3 +96,6 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-betwee
 footer .logo{color:var(--ink)}
 .err{color:#e9a19a}
 .mono text{font-family:var(--f-head)}
+
+nav .btn{white-space:nowrap}
+@media(max-width:520px){.logo{font-size:15px;letter-spacing:.08em}nav .btn{padding:0 14px;font-size:13px}}
